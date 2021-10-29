@@ -1,6 +1,9 @@
 # **Los Cazafantasmas**
 
+![alt text](https://m.media-amazon.com/images/I/418o+elBMcL._AC_SX466_.jpg "Logo Title Text 1")
 
+
+Nuestra organización se dedica a cazar / capturar fantasmas de todos los tipos y tamaños. Tenemos una tecnología que está a otro nivel, con pistolas de protones capazes de 
 
 |Nombre Fantasma|Imagen|
 |:---------------:|:------:|
