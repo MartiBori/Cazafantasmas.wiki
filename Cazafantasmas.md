@@ -1,1 +1,9 @@
-Welcome to the Cazafantasmas wiki!
+# **Los Cazafantasmas**
+
+
+
+|Nombre Fantasma|Imagen|Link|
+|:---------------:|:------:|:----:|
+|1|1|1|
+|2|2|2|
+|3|3|3|
