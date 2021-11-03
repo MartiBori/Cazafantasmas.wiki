@@ -12,4 +12,4 @@ Nuestra organización se dedica a cazar / capturar fantasmas de todos los tipos 
 |3|3|https://external-preview.redd.it/Q5uvK9GrmOLTxZiHsKqgDypieC4wxreK4LcdPuICdIE.jpg?auto=webp&s=91353959b8fddddc346293c0e3b4ae57c7cca7b8
 
 
-<img src="https://static.vecteezy.com/system/resources/previews/002/323/608/non_2x/phone-icon-flat-style-isolated-on-white-background-free-vector.jpg" width="80" height="80"/> 93 666 66 66 
+<img src="https://static.vecteezy.com/system/resources/previews/002/323/608/non_2x/phone-icon-flat-style-isolated-on-white-background-free-vector.jpg" width="80" height="80"/> 555-2638 
