@@ -1,2 +1,1 @@
-hola
-muñaño
+![Un Boo (テレサ, Teresa) es un tipo de fantasma que aparece en varios videojuegos de Mario, de la compañía Nintendo.](https://static.wikia.nocookie.net/wiki_super_mario_bros_0/images/7/7c/Boo.png/revision/latest?cb=20200418175923&path-prefix=es)
