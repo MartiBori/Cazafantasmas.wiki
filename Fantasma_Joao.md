@@ -1,7 +1,7 @@
 ## BOO, EL FANTASMA DE MARIO BROS
 ### Datos sobre el fantasma ###
 
-* Creada por Shigeru Miyamoto Takashi Tezuka
+* Creado por Shigeru Miyamoto Takashi Tezuka
 * Primera aparición Super Mario Bros 3 (1988)
 * Sus aliados son Bowser, Wario y Waluigi
 * Sus enemigos son Mario y Luigi
