@@ -1,6 +1,6 @@
 # GITHUB, MARKDOWN & WIKI
-## Wiki realizada por
-### Lorena Serrán
-### Martí Bori
-### Naomi Valdez
-### Joao Xavier Vasques [I'm an inline-style link](https://www.google.com)
+## Wiki realizada por 
+### Lorena Serrán [Sección Lorena](https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Lorena)
+### Martí Bori [Sección Martí](https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Martí)
+### Naomi Valdez [Sección Naomi](https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Naomi)
+### Joao Xavier Vasques [Sección Joao](https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Joao)
