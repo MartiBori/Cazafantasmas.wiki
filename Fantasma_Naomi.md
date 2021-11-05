@@ -1,8 +1,8 @@
-# **Fantasma Huevo**
+# **Eggtoplasma**
 
-| Nombre        | Foto          | 
+|        |       | 
 | ------------- |:-------------:|
-| Eggtoplasma   | ![alt text](https://preview.redd.it/6hrta3aijo931.jpg?auto=webp&s=b7e9e227764da3aa3644f67ca3846c6a2dacf1bf "Logo Title Text 1") |
+| ![alt text](https://preview.redd.it/6hrta3aijo931.jpg?auto=webp&s=b7e9e227764da3aa3644f67ca3846c6a2dacf1bf "Logo Title Text 1")  | Este fantasma puede hasta parecer gracioso a primera vista, pero es muy peligroso |
 
 _El fantasma huevo o también conocido como "eggtoplasma" es un fantasma muy poco conocido pero más común de lo que te imaginas._
 
