@@ -8,7 +8,7 @@ Nuestra organización se dedica a cazar / capturar fantasmas de todos los tipos 
 |Nombre Fantasma|Imagen|
 |:---------------:|:------:|
 |Rex, el policía fantasma| <a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Lorena"><img src="https://i.pinimg.com/originals/94/c4/03/94c403ebbd35afa382b12bc5802b95bd.jpg" width="400" height="700"  />
-|"LaRisa"|2|<a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Lorena"><img src=https://i.ytimg.com/vi/-2exuoN-_98/maxresdefault.jpg
+|"LaRisa"|2|<a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Marti"><img src="https://i.ytimg.com/vi/-2exuoN-_98/maxresdefault.jpg"
 |3|3|https://external-preview.redd.it/Q5uvK9GrmOLTxZiHsKqgDypieC4wxreK4LcdPuICdIE.jpg?auto=webp&s=91353959b8fddddc346293c0e3b4ae57c7cca7b8
 |4|4|
 
