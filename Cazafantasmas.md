@@ -9,7 +9,6 @@ Nuestra organización se dedica a cazar / capturar fantasmas de todos los tipos 
 |:---------------:|:------:|
 |Rex, el policía fantasma| <a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Lorena"><img src="https://i.pinimg.com/originals/94/c4/03/94c403ebbd35afa382b12bc5802b95bd.jpg" width="400" height="700"  />
 |LaRisa| <a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Marti"><img src="https://s2.glbimg.com/yEYpGP1sxgbKjPnYFYqcRlwyuVQ=/620x620/smart/e.glbimg.com/og/ed/f/original/2020/10/30/google-lanca-figuras-de-halloween-em-3d-fantasma.jpg" width="600" height="500"  />
-|3|3|https://external-preview.redd.it/Q5uvK9GrmOLTxZiHsKqgDypieC4wxreK4LcdPuICdIE.jpg?auto=webp&s=91353959b8fddddc346293c0e3b4ae57c7cca7b8
 |Boo, el fantasma de Mario Bros|<a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Joao"><img src="https://static.wikia.nocookie.net/wiki_super_mario_bros_0/images/7/7c/Boo.png/revision/latest?cb=20200418175923&path-prefix=es" width="572" height="585"  />
 |Eggtoplasma| <a href="https://i.redd.it/6hrta3aijo931.jpg"><img src="https://i.redd.it/6hrta3aijo931.jpg" width="400" height="700"  />
 
