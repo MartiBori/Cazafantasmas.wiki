@@ -13,5 +13,8 @@ Nuestra organización se dedica a cazar / capturar fantasmas de todos los tipos 
 |Boo, el fantasma de Mario Bros|<a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Joao"><img src="https://static.wikia.nocookie.net/wiki_super_mario_bros_0/images/7/7c/Boo.png/revision/latest?cb=20200418175923&path-prefix=es" width="762" height="780"  />
 |
 
+Telefono de contacto en caso de ser mordido por alguno de estos fantasmas 
 
 <img src="https://static.vecteezy.com/system/resources/previews/002/323/608/non_2x/phone-icon-flat-style-isolated-on-white-background-free-vector.jpg" width="80" height="80"/> 555-2638 
+
+*El servicio de este telefono solo aportara soporte moral en caso de contacto con fantasmas, no enviará a nadie en su rescate.*
