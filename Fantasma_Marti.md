@@ -8,6 +8,9 @@ Es un fantasma dormilón que solo aparece en halloween/la castanyada y solo se d
 
 Si alguna vez ves este fantasma, debes hacer lo siguiente:
 
-Saludarlo - acto seguido internamente rezar un padre nuestro - hacerle una ofrenda de paz con cualquier cosa que tengas a mano - por último solo te queda esperear que no le guste tu holor.
+* Saludarlo
+* Acto seguido internamente rezar un padre nuestro 
+* Hacerle una ofrenda de paz con cualquier cosa que tengas a mano 
+* Por último solo te queda esperear que no le guste tu holor.
 
  
