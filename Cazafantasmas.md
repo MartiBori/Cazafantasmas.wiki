@@ -11,7 +11,7 @@ Nuestra organización se dedica a cazar / capturar fantasmas de todos los tipos 
 |LaRisa| <a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Marti"><img 
 src="https://i.ytimg.com/vi/-2exuoN-_98/maxresdefault.jpg" width="400" height="700" />
 |3|3|https://external-preview.redd.it/Q5uvK9GrmOLTxZiHsKqgDypieC4wxreK4LcdPuICdIE.jpg?auto=webp&s=91353959b8fddddc346293c0e3b4ae57c7cca7b8
-|Boo, el fantasma de Mario Bros|<a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Joao"><img src="https://static.wikia.nocookie.net/wiki_super_mario_bros_0/images/7/7c/Boo.png/revision/latest?cb=20200418175923&path-prefix=es" width="1525" height="1560"  />
+|Boo, el fantasma de Mario Bros|<a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Joao"><img src="https://static.wikia.nocookie.net/wiki_super_mario_bros_0/images/7/7c/Boo.png/revision/latest?cb=20200418175923&path-prefix=es" width="1080" height="720"  />
 |
 
 
