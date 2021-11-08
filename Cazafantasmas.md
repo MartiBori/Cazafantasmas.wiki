@@ -5,6 +5,8 @@
 
 Nuestra organización se dedica a cazar / capturar fantasmas de todos los tipos y tamaños. Tenemos una tecnología que está a otro nivel, con pistolas de protones capazes de terminar con cualquier fantasma que se ponga en nuestro camino.
 
+Como por ejemplo:
+
 |Nombre Fantasma|Imagen|
 |:---------------:|:------:|
 |Rex, el policía fantasma| <a href="https://github.com/MartiBori/Cazafantasmas/wiki/Fantasma_Lorena"><img src="https://i.pinimg.com/originals/94/c4/03/94c403ebbd35afa382b12bc5802b95bd.jpg" width="400" height="700"  />
